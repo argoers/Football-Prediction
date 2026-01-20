@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "272647550654",
+    "project_id": "football-prediction-72ac3",
+    "storage_bucket": "football-prediction-72ac3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:272647550654:android:f86411bd5a54d2e002d0ef",
+        "android_client_info": {
+          "package_name": "com.example.football_prediction"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1Q6C_wOdhA4zUNx7d7LgrRXe-7KecbCk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
